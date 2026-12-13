@@ -234,7 +234,7 @@ The VM is using all the cpu cores of the host by default, you can use `cpu` opti
 
 ## 5. Select release
 
-It uses [the MidnightBSD 4.0.9](conf/default.release.conf) by default, you can use `release` option to use another version of MidnightBSD:
+It uses [the MidnightBSD 4.1.0](conf/default.release.conf) by default, you can use `release` option to use another version of MidnightBSD:
 
 ```yaml
 ...
@@ -258,7 +258,7 @@ You can also give only the leading, `.` separated part of a release. The newest 
 ...
 ```
 
-Here `release: "4"` runs the newest `4.x` release of MidnightBSD. Every leading part works the same way, this action ships 2, 3, 4. Give more parts to narrow it down: `release: "4.0"` runs the newest `4.0.x`. Each part you give has to match in full, so a release that does not exist fails the job instead of quietly falling back to another one.
+Here `release: "4"` runs the newest `4.x` release of MidnightBSD. Every leading part works the same way, this action ships 2, 3, 4. Give more parts to narrow it down: `release: "4.1"` runs the newest `4.1.x`. Each part you give has to match in full, so a release that does not exist fails the job instead of quietly falling back to another one.
 
 ## 6. Select architecture
 
