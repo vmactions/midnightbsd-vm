@@ -142,3 +142,21 @@
             arch: loongarch64
           - release: "4.1.0"
             arch: armv7
+          - release: "4.1.1"
+            arch: aarch64
+          - release: "4.1.1"
+            arch: riscv64
+          - release: "4.1.1"
+            arch: powerpc64
+          - release: "4.1.1"
+            arch: sparc64
+          - release: "4.1.1"
+            arch: ppc64le
+          - release: "4.1.1"
+            arch: s390x
+          - release: "4.1.1"
+            arch: i386
+          - release: "4.1.1"
+            arch: loongarch64
+          - release: "4.1.1"
+            arch: armv7

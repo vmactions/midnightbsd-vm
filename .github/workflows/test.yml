@@ -40,7 +40,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0"
+        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0", "4.1.1"
  ]
         arch: [ "aarch64", "", "riscv64", "powerpc64", "sparc64", "ppc64le", "s390x", "i386", "loongarch64", "armv7"]
         runs: [ "ubuntu-26.04", "ubuntu-26.04-arm"]
@@ -213,6 +213,24 @@ jobs:
             arch: loongarch64
           - release: "4.1.0"
             arch: armv7
+          - release: "4.1.1"
+            arch: aarch64
+          - release: "4.1.1"
+            arch: riscv64
+          - release: "4.1.1"
+            arch: powerpc64
+          - release: "4.1.1"
+            arch: sparc64
+          - release: "4.1.1"
+            arch: ppc64le
+          - release: "4.1.1"
+            arch: s390x
+          - release: "4.1.1"
+            arch: i386
+          - release: "4.1.1"
+            arch: loongarch64
+          - release: "4.1.1"
+            arch: armv7
 
 
     runs-on: ${{ matrix.runs }}
@@ -235,7 +253,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -326,7 +344,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0"
+        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0", "4.1.1"
  ]
         arch: [ "aarch64", "", "riscv64", "powerpc64", "sparc64", "ppc64le", "s390x", "i386", "loongarch64", "armv7"]
         runs: [ "ubuntu-26.04", "ubuntu-26.04-arm"]
@@ -499,6 +517,24 @@ jobs:
             arch: loongarch64
           - release: "4.1.0"
             arch: armv7
+          - release: "4.1.1"
+            arch: aarch64
+          - release: "4.1.1"
+            arch: riscv64
+          - release: "4.1.1"
+            arch: powerpc64
+          - release: "4.1.1"
+            arch: sparc64
+          - release: "4.1.1"
+            arch: ppc64le
+          - release: "4.1.1"
+            arch: s390x
+          - release: "4.1.1"
+            arch: i386
+          - release: "4.1.1"
+            arch: loongarch64
+          - release: "4.1.1"
+            arch: armv7
 
 
     runs-on: ${{ matrix.runs }}
@@ -513,7 +549,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -660,7 +696,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0"
+        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0", "4.1.1"
  ]
         arch: [ "aarch64", "", "riscv64", "powerpc64", "sparc64", "ppc64le", "s390x", "i386", "loongarch64", "armv7"]
         runs: [ "ubuntu-26.04", "ubuntu-26.04-arm"]
@@ -833,6 +869,24 @@ jobs:
             arch: loongarch64
           - release: "4.1.0"
             arch: armv7
+          - release: "4.1.1"
+            arch: aarch64
+          - release: "4.1.1"
+            arch: riscv64
+          - release: "4.1.1"
+            arch: powerpc64
+          - release: "4.1.1"
+            arch: sparc64
+          - release: "4.1.1"
+            arch: ppc64le
+          - release: "4.1.1"
+            arch: s390x
+          - release: "4.1.1"
+            arch: i386
+          - release: "4.1.1"
+            arch: loongarch64
+          - release: "4.1.1"
+            arch: armv7
 
 
     runs-on: ${{ matrix.runs }}
@@ -854,7 +908,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -987,7 +1041,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}', 'tar') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         mem: 4096
         debug: true
@@ -1054,7 +1108,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}', '9p') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         mem: 4096
         debug: true
@@ -1100,7 +1154,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0"
+        release: [ "2.2.8", "3.2.4", "4.0.4", "4.0.6", "4.0.7", "4.0.8", "4.0.9", "4.1.0", "4.1.1"
  ]
         arch: [ "aarch64", "", "riscv64", "powerpc64", "sparc64", "ppc64le", "s390x", "i386", "loongarch64", "armv7"]
         runs: [ "ubuntu-26.04", "ubuntu-26.04-arm"]
@@ -1268,6 +1322,24 @@ jobs:
             arch: loongarch64
           - release: "4.1.0"
             arch: armv7
+          - release: "4.1.1"
+            arch: aarch64
+          - release: "4.1.1"
+            arch: riscv64
+          - release: "4.1.1"
+            arch: powerpc64
+          - release: "4.1.1"
+            arch: sparc64
+          - release: "4.1.1"
+            arch: ppc64le
+          - release: "4.1.1"
+            arch: s390x
+          - release: "4.1.1"
+            arch: i386
+          - release: "4.1.1"
+            arch: loongarch64
+          - release: "4.1.1"
+            arch: armv7
 
 
 
@@ -1282,7 +1354,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1391,7 +1463,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in MidnightBSD
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1480,7 +1552,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in MidnightBSD
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1528,7 +1600,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1651,7 +1723,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         mem: 4096
         debug: true
@@ -1714,7 +1786,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         mem: 4096
         debug: true
@@ -1795,7 +1867,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         mem: 4096
         debug: true
@@ -1857,7 +1929,7 @@ jobs:
     - name: Test in MidnightBSD
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         mem: 4096
         debug: true
@@ -1932,7 +2004,7 @@ jobs:
     - name: Test in MidnightBSD
       id: testerr
       continue-on-error: true
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1978,7 +2050,7 @@ jobs:
     - name: Test in MidnightBSD
       id: testpass
       continue-on-error: true
-      uses: vmactions/midnightbsd-vm@91a692f2d0ad82e0d89d69ad72be45345a674072
+      uses: vmactions/midnightbsd-vm@d5e4b8606e30fc41b688024d8ec65a9f3fbb9f12
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
