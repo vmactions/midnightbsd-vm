@@ -239,7 +239,7 @@ The VM is using all the cpu cores of the host by default, you can use `cpu` opti
 
 ## 5. Select release
 
-It uses [the MidnightBSD 4.1.0](conf/default.release.conf) by default, you can use `release` option to use another version of MidnightBSD:
+It uses [the MidnightBSD 4.1.1](conf/default.release.conf) by default, you can use `release` option to use another version of MidnightBSD:
 
 ```yaml
 ...
