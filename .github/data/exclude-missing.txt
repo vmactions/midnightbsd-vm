@@ -16,6 +16,10 @@
             arch: loongarch64
           - release: "2.2.8"
             arch: armv7
+          - release: "2.2.8"
+            arch: powerpc
+          - release: "2.2.8"
+            arch: alpha
           - release: "3.2.4"
             arch: aarch64
           - release: "3.2.4"
@@ -34,6 +38,10 @@
             arch: loongarch64
           - release: "3.2.4"
             arch: armv7
+          - release: "3.2.4"
+            arch: powerpc
+          - release: "3.2.4"
+            arch: alpha
           - release: "4.0.4"
             arch: aarch64
           - release: "4.0.4"
@@ -52,6 +60,10 @@
             arch: loongarch64
           - release: "4.0.4"
             arch: armv7
+          - release: "4.0.4"
+            arch: powerpc
+          - release: "4.0.4"
+            arch: alpha
           - release: "4.0.6"
             arch: aarch64
           - release: "4.0.6"
@@ -70,6 +82,10 @@
             arch: loongarch64
           - release: "4.0.6"
             arch: armv7
+          - release: "4.0.6"
+            arch: powerpc
+          - release: "4.0.6"
+            arch: alpha
           - release: "4.0.7"
             arch: aarch64
           - release: "4.0.7"
@@ -88,6 +104,10 @@
             arch: loongarch64
           - release: "4.0.7"
             arch: armv7
+          - release: "4.0.7"
+            arch: powerpc
+          - release: "4.0.7"
+            arch: alpha
           - release: "4.0.8"
             arch: aarch64
           - release: "4.0.8"
@@ -106,6 +126,10 @@
             arch: loongarch64
           - release: "4.0.8"
             arch: armv7
+          - release: "4.0.8"
+            arch: powerpc
+          - release: "4.0.8"
+            arch: alpha
           - release: "4.0.9"
             arch: aarch64
           - release: "4.0.9"
@@ -124,6 +148,10 @@
             arch: loongarch64
           - release: "4.0.9"
             arch: armv7
+          - release: "4.0.9"
+            arch: powerpc
+          - release: "4.0.9"
+            arch: alpha
           - release: "4.1.0"
             arch: aarch64
           - release: "4.1.0"
@@ -142,6 +170,10 @@
             arch: loongarch64
           - release: "4.1.0"
             arch: armv7
+          - release: "4.1.0"
+            arch: powerpc
+          - release: "4.1.0"
+            arch: alpha
           - release: "4.1.1"
             arch: aarch64
           - release: "4.1.1"
@@ -160,3 +192,7 @@
             arch: loongarch64
           - release: "4.1.1"
             arch: armv7
+          - release: "4.1.1"
+            arch: powerpc
+          - release: "4.1.1"
+            arch: alpha
